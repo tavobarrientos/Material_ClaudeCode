@@ -1,0 +1,20 @@
+<Eyebrow>M6 · SDK</Eyebrow>
+
+## query() en TypeScript
+
+```typescript
+import { query } from "@anthropic-ai/claude-agent-sdk";
+
+for await (const msg of query({
+  prompt: "Corre npm test y explica cada falla",
+  options: {
+    allowedTools: ["Read", "Grep", "Bash(npm test*)"],
+    permissionMode: "default",
+    maxTurns: 10,
+  },
+})) {
+  if (msg.type === "result") console.log(msg.result, msg.total_cost_usd);
+}
+```
+
+<Callout>`query()` regresa un **stream de mensajes**: tú decides qué hacer con cada uno.</Callout>

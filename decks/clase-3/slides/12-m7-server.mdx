@@ -1,0 +1,22 @@
+<Eyebrow>M7 · TypeScript SDK</Eyebrow>
+
+## Un MCP server con una tool
+
+```typescript
+import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
+import { z } from "zod";
+
+const server = new McpServer({ name: "tinybiz", version: "0.1.0" });
+
+server.registerTool("get_low_stock", {
+  description: "Productos en o bajo su stock mínimo",
+  inputSchema: { limit: z.number().default(20) },
+}, async ({ limit }) => ({
+  content: [{ type: "text", text: JSON.stringify(await lowStock(limit)) }],
+}));
+
+await server.connect(new StdioServerTransport());
+```
+
+<Callout>La **description** es el prompt de la tool: escríbela para el modelo.</Callout>

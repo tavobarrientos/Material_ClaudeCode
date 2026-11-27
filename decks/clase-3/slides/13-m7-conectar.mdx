@@ -1,0 +1,15 @@
+<Eyebrow>M7 · Conectar</Eyebrow>
+
+## Exponerlo a Claude Code
+
+<Terminal path="~/capstone">
+  ```bash
+  npm run build
+  claude mcp add tinybiz --scope project -- node dist/mcp/server.js
+  # crea .mcp.json en el repo: todo el equipo lo hereda
+  claude mcp list
+  # dentro de Claude Code: /mcp para ver estado y tools
+  ```
+</Terminal>
+
+<Callout>Prueba: **"¿qué productos tengo que surtir?"** debería llamar a `get_low_stock`.</Callout>

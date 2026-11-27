@@ -33,3 +33,18 @@ npm install
 npm run dev       # http://localhost:8000 — tecla S para speaker notes
 npm run pdf       # exporta a PDF
 ```
+
+## Clase 3
+
+M6 Agent SDK headless · M7 MCP servers · M8 Patterns avanzados · Demo final — labs 06–07 (22 slides).
+
+- Deck: [`decks/clase-3/`](decks/clase-3/)
+- PDF: [`decks/pdf/clase-3.pdf`](decks/pdf/clase-3.pdf)
+- Guía de estudio: [`guias/guia-clase-3.pdf`](guias/guia-clase-3.pdf)
+
+```bash
+cd decks/clase-3
+npm install
+npm run dev       # http://localhost:8000 — tecla S para speaker notes
+npm run pdf       # exporta a PDF
+```

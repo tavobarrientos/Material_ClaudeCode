@@ -29,5 +29,4 @@ capstone/
 guias/*
 !guias/guia-clase-1.pdf
 !guias/guia-clase-2.pdf
-decks/clase-3/
-decks/pdf/clase-3.pdf
+!guias/guia-clase-3.pdf

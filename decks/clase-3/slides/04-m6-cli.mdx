@@ -1,0 +1,14 @@
+<Eyebrow>M6 · CLI</Eyebrow>
+
+## Headless en una línea
+
+<Terminal path="~/capstone">
+  ```bash
+  claude -p "Revisa el diff contra main y lista riesgos" \
+    --output-format json \
+    --allowedTools "Read,Grep,Glob,Bash(git diff*)" \
+    | jq -r '.result'
+  ```
+</Terminal>
+
+<Callout>Headless **no pregunta**: los permisos se dan por adelantado con `--allowedTools`.</Callout>

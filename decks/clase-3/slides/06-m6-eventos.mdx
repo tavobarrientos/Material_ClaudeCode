@@ -1,0 +1,15 @@
+<Eyebrow>M6 · Streaming</Eyebrow>
+
+## Los eventos que vas a manejar
+
+<table>
+  <thead><tr><th>type</th><th>Cuándo llega</th><th>Para qué te sirve</th></tr></thead>
+  <tbody>
+    <tr><td><code>system</code></td><td>Al iniciar (subtype init)</td><td>Modelo, tools y MCP servers cargados</td></tr>
+    <tr><td><code>assistant</code></td><td>Cada respuesta del modelo</td><td>Texto y tool calls en curso</td></tr>
+    <tr><td><code>user</code></td><td>Resultado de cada tool</td><td>Ver qué regresó un comando o archivo</td></tr>
+    <tr><td><code>result</code></td><td>Al terminar</td><td>Resultado final, turnos y costo</td></tr>
+  </tbody>
+</table>
+
+<Callout>Las tool calls se manejan **programáticamente**: logs, límites y aprobaciones en tu código.</Callout>

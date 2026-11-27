@@ -1,0 +1,22 @@
+<Eyebrow>M6 · Headless</Eyebrow>
+
+## CLI headless vs Agent SDK
+
+<Compare>
+  <Col title="claude -p">
+    - Una línea en un script o en CI
+    - `--output-format json` o `stream-json`
+    - Ideal: tareas puntuales y pipelines simples
+  </Col>
+  <Col title="Claude Agent SDK">
+    - Librería de TypeScript o Python
+    - Controlas eventos, tools y permisos en código
+    - Ideal: orquestar subagents y **consolidar resultados**
+  </Col>
+</Compare>
+
+<Callout>Si necesitas **decidir algo con la salida** del agente, usa el SDK.</Callout>
+
+<Notes>
+- El Claude Code SDK cambió de nombre a Claude Agent SDK: paquete @anthropic-ai/claude-agent-sdk.
+</Notes>

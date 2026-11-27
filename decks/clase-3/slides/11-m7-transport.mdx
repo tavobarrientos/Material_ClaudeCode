@@ -1,0 +1,18 @@
+<Eyebrow>M7 · Transport</Eyebrow>
+
+## stdio vs HTTP
+
+<Compare>
+  <Col title="stdio">
+    - El host lanza el server como proceso local
+    - Cero red, cero auth
+    - Ideal: tools de tu repo y tu máquina
+  </Col>
+  <Col title="Streamable HTTP">
+    - El server corre como servicio remoto
+    - Requiere auth (OAuth o tokens)
+    - Ideal: compartirlo con todo el equipo
+  </Col>
+</Compare>
+
+<Callout>Hoy usamos **stdio**. SSE es el transport anterior: para servers nuevos, Streamable HTTP.</Callout>

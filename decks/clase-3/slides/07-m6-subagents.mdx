@@ -1,0 +1,25 @@
+<Eyebrow>M6 · Orquestación</Eyebrow>
+
+## Subagents definidos desde TypeScript
+
+```typescript
+const agents = {
+  "security-reviewer": {
+    description: "Revisa riesgos de seguridad en el diff",
+    prompt: "Solo seguridad. Responde en JSON: [{file, line, risk}]",
+    tools: ["Read", "Grep", "Bash(git diff*)"],
+  },
+  "test-reviewer": {
+    description: "Revisa cobertura de pruebas del diff",
+    prompt: "Solo pruebas faltantes. Responde en JSON: [{file, missing}]",
+    tools: ["Read", "Grep", "Glob"],
+  },
+};
+const prompt = "Usa ambos reviewers en paralelo y consolida en un reporte";
+```
+
+<Callout>Salida en **JSON** = puedes consolidar, filtrar y fallar el build en código.</Callout>
+
+<Notes>
+- Se pasan como options.agents en query(). Mismo concepto que .claude/agents/ pero en código.
+</Notes>

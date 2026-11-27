@@ -1,0 +1,10 @@
+---
+layout: pitfall
+---
+
+## La tool que lo hace todo
+
+<Pitfall>
+  <Anti>Exponer una sola tool genérica como run_sql o call_api. El modelo improvisa queries, se salta reglas de negocio y abres la puerta a borrar datos.</Anti>
+  <Fix>Tools de intención con parámetros acotados y validados con zod: get_low_stock(limit), register_payment(customerId, amount). Las reglas viven en el server, no en el prompt.</Fix>
+</Pitfall>

@@ -1,0 +1,17 @@
+<Eyebrow>M7 · MCP</Eyebrow>
+
+## Host, client y server
+
+```mermaid
+flowchart LR
+  H[Host<br/>Claude Code] --> C[MCP client]
+  C <-->|JSON-RPC| S[MCP server<br/>tinybiz]
+  S --> DB[(SQLite de Tinybiz)]
+  S --> API[APIs internas]
+```
+
+<Callout>El server expone **tools**; Claude decide cuándo llamarlas según su descripción.</Callout>
+
+<Notes>
+- Además de tools, MCP define resources y prompts. Hoy nos enfocamos en tools.
+</Notes>
