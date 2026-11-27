@@ -26,7 +26,3 @@ Thumbs.db
 
 # Not published yet
 capstone/
-guias/*
-!guias/guia-clase-1.pdf
-!guias/guia-clase-2.pdf
-!guias/guia-clase-3.pdf
